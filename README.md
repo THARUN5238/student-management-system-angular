@@ -57,3 +57,16 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+git status
+## Screenshots
+
+## Screenshots
+
+### 1. Student Management Dashboard
+![Student Management Dashboard](./screenshots/01-student-list.png)
+
+### 2. Student Registration Form
+![Student Registration Form](./screenshots/02-student-form.png)
+
+### 3. Student Search Results
+![Student Search Results](./screenshots/03-search-results.png)
